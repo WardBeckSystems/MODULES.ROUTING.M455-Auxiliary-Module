@@ -16,5 +16,5 @@ May needs the pots cleaned
 Hasn’t been used for 10 years
 I have many other modules and cards for ward Beck in my store here.  I will save you money on combined shipping  I may have other identical modules in good working condition, just ask.
 
-![M455 - Auxiliary Module - 35755324 - 01.jpg](<M455 - Auxiliary Module - 35755324 - 01.jpg>)
-![M455 - Auxiliary Module - 35755324 - 02.jpg](<M455 - Auxiliary Module - 35755324 - 02.jpg>)
+![M455 - Auxiliary Module - 35755324 - 01.jpg](<35755324 - 01.jpg>)
+![M455 - Auxiliary Module - 35755324 - 02.jpg](<35755324 - 02.jpg>)

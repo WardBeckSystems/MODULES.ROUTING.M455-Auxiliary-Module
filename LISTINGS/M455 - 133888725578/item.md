@@ -8,4 +8,4 @@ _Ward Beck Systems WBS M455 (x2) vintage Aux Send Modules ' Canadian Neve '_
 - Seen on: eBay
 - Link: https://www.ebay.com/itm/133888725578
 
-![M455 - Auxiliary Module - 133888725578 - 01.jpg](<M455 - Auxiliary Module - 133888725578 - 01.jpg>)
+![M455 - Auxiliary Module - 133888725578 - 01.jpg](<133888725578 - 01.jpg>)
