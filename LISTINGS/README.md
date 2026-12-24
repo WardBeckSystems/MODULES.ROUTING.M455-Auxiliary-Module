@@ -11,7 +11,7 @@
 
 ## M455 - Auxiliary Module - 35755324
 
-**SOLD** · $36.35 · 2020|53-09-14 · Summerland, Canada · [details](<M455 - 35755324/item.md>)
+**SOLD** · $36.34 · 2020|53-09-14 · Summerland, Canada · [details](<M455 - 35755324/item.md>)
 
 <a href="M455%20-%2035755324/35755324%20-%2001.jpg"><img src="M455%20-%2035755324/35755324%20-%2001.jpg" width="200" alt="M455 - Auxiliary Module - 35755324 - 01.jpg"></a>
 <a href="M455%20-%2035755324/35755324%20-%2002.jpg"><img src="M455%20-%2035755324/35755324%20-%2002.jpg" width="200" alt="M455 - Auxiliary Module - 35755324 - 02.jpg"></a>
